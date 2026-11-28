@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.naitik.ai",
+        "sha256_cert_fingerprints": ["39:C4:2A:0A:4C:13:C4:5D:05:B3:89:D1:B8:14:5C:24:46:1B:9B:CE:84:BD:83:93:8C:78:92:FD:DC:46:46:1C"]
+      }
+    }]
